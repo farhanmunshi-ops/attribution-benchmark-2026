@@ -1,0 +1,261 @@
+vertical,verticalLabel,company,url,finalUrl,httpStatus,checkedAt,thirdPartyGtm,firstPartySgtm,consentDefault,hasCmp,hasClickIdCapture,hasMetaPixel,hasIframeBooker,isShopify,refPolicy
+b2b-saas,B2B SaaS & MarTech,HubSpot,https://www.hubspot.com,https://www.hubspot.com/,200,2026-11-27T03:47:34.177Z,False,False,False,False,False,False,False,False,no-referrer-when-downgrade
+b2b-saas,B2B SaaS & MarTech,Salesforce,https://www.salesforce.com,https://www.salesforce.com/?bc=DB,200,2026-11-27T03:47:34.240Z,False,False,False,True,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Webflow,https://webflow.com,https://webflow.com/,200,2026-11-27T03:47:34.241Z,False,False,False,False,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Gong,https://www.gong.io,https://www.gong.io/,200,2026-11-27T03:47:34.242Z,True,False,False,True,False,False,True,False,unset
+b2b-saas,B2B SaaS & MarTech,Chili Piper,https://www.chilipiper.com,https://www.chilipiper.com/,200,2026-11-27T03:47:34.242Z,False,False,False,False,False,False,True,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Calendly,https://calendly.com,https://calendly.com/,200,2026-11-27T03:47:34.243Z,False,False,False,True,False,False,True,False,unset
+b2b-saas,B2B SaaS & MarTech,Typeform,https://www.typeform.com,https://www.typeform.com/,200,2026-11-27T03:47:34.243Z,False,False,False,True,False,False,True,False,unset
+b2b-saas,B2B SaaS & MarTech,Klaviyo,https://www.klaviyo.com,https://www.klaviyo.com/,200,2026-11-27T03:47:34.243Z,False,False,False,True,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Segment,https://segment.com,https://www.twilio.com/en-us/segment,200,2026-11-27T03:47:34.243Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Attentive,https://www.attentive.com,https://www.attentive.com/,200,2026-11-27T03:47:34.244Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Gorgias,https://www.gorgias.com,https://www.gorgias.com/,200,2026-11-27T03:47:34.244Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Vanta,https://www.vanta.com,https://www.vanta.com/,200,2026-11-27T03:47:34.244Z,False,False,True,True,False,False,True,False,unset
+b2b-saas,B2B SaaS & MarTech,Drata,https://drata.com,https://drata.com/,403,2026-11-27T03:47:34.245Z,False,False,False,False,False,False,False,False,same-origin
+b2b-saas,B2B SaaS & MarTech,Rippling,https://www.rippling.com,https://www.rippling.com/,200,2026-11-27T03:47:34.245Z,False,False,False,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Deel,https://www.deel.com,https://www.deel.com/,200,2026-11-27T03:47:34.245Z,False,False,True,True,False,False,False,False,same-origin
+b2b-saas,B2B SaaS & MarTech,Notion,https://www.notion.com,https://www.notion.com/,200,2026-11-27T03:47:34.245Z,False,False,False,False,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Airtable,https://www.airtable.com,https://www.airtable.com/,200,2026-11-27T03:47:34.245Z,True,False,True,True,False,False,False,False,no-referrer-when-downgrade
+b2b-saas,B2B SaaS & MarTech,Monday.com,https://monday.com,https://monday.com/,200,2026-11-27T03:47:34.245Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Asana,https://asana.com,https://asana.com/,200,2026-11-27T03:47:34.246Z,False,False,False,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,ClickUp,https://clickup.com,https://clickup.com/,200,2026-11-27T03:47:34.246Z,False,False,True,True,False,False,False,False,no-referrer-when-downgrade
+b2b-saas,B2B SaaS & MarTech,PostHog,https://posthog.com,https://posthog.com/,200,2026-11-27T03:47:34.365Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Amplitude,https://amplitude.com,https://amplitude.com/,200,2026-11-27T03:47:34.417Z,False,False,True,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Mixpanel,https://mixpanel.com,https://mixpanel.com/home/,200,2026-11-27T03:47:34.421Z,False,False,False,False,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Linear,https://linear.app,https://linear.app/,200,2026-11-27T03:47:34.431Z,False,False,False,False,False,False,False,False,same-origin
+b2b-saas,B2B SaaS & MarTech,Vercel,https://vercel.com,https://vercel.com/,200,2026-11-27T03:47:34.444Z,False,False,False,False,False,False,False,False,origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Retool,https://retool.com,https://retool.com/,200,2026-11-27T03:47:34.454Z,False,False,False,False,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Figma,https://www.figma.com,https://www.figma.com/,200,2026-11-27T03:47:34.463Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Miro,https://miro.com,https://miro.com/,200,2026-11-27T03:47:34.466Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Loom,https://www.loom.com,https://www.loom.com/,200,2026-11-27T03:47:34.476Z,False,False,False,True,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Intercom,https://www.intercom.com,https://www.intercom.com/,200,2026-11-27T03:47:34.494Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Zendesk,https://www.zendesk.com,https://www.zendesk.com/,200,2026-11-27T03:47:34.499Z,False,False,False,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Freshworks,https://www.freshworks.com,https://www.freshworks.com/,403,2026-11-27T03:47:34.508Z,False,False,False,False,False,False,False,False,same-origin
+b2b-saas,B2B SaaS & MarTech,Pipedrive,https://www.pipedrive.com,https://www.pipedrive.com/,200,2026-11-27T03:47:34.526Z,False,False,False,True,False,False,False,False,no-referrer-when-downgrade
+b2b-saas,B2B SaaS & MarTech,Apollo.io,https://www.apollo.io,https://www.apollo.io/,200,2026-11-27T03:47:34.543Z,True,False,True,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,ZoomInfo,https://www.zoominfo.com,https://www.zoominfo.com/,200,2026-11-27T03:47:34.582Z,False,False,False,True,True,False,False,False,origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,6sense,https://6sense.com,https://6sense.com/,403,2026-11-27T03:47:34.586Z,False,False,False,False,False,False,False,False,same-origin
+b2b-saas,B2B SaaS & MarTech,Demandbase,https://www.demandbase.com,https://www.demandbase.com/,200,2026-11-27T03:47:34.606Z,False,False,False,True,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Outreach,https://www.outreach.io,https://www.outreach.ai/,200,2026-11-27T03:47:34.611Z,False,False,False,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Salesloft,https://www.salesloft.com,https://www.salesloft.com/,200,2026-11-27T03:47:34.616Z,False,False,False,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Clari,https://www.clari.com,https://www.salesloft.com/,200,2026-11-27T03:47:34.620Z,False,False,False,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Highspot,https://www.highspot.com,https://www.highspot.com/,200,2026-11-27T03:47:34.625Z,False,False,True,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Seismic,https://seismic.com,https://www.seismic.com/,200,2026-11-27T03:47:34.629Z,False,False,False,True,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Workday,https://www.workday.com,https://www.workday.com/,200,2026-11-27T03:47:34.637Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,ServiceNow,https://www.servicenow.com,https://www.servicenow.com/,403,2026-11-27T03:47:34.659Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Datadog,https://www.datadoghq.com,https://www.datadoghq.com/,200,2026-11-27T03:47:34.661Z,False,False,False,True,False,False,False,False,no-referrer-when-downgrade
+b2b-saas,B2B SaaS & MarTech,Snowflake,https://www.snowflake.com,https://www.snowflake.com/en/,403,2026-11-27T03:47:34.679Z,False,False,False,False,False,False,False,False,same-origin
+b2b-saas,B2B SaaS & MarTech,Databricks,https://www.databricks.com,https://www.databricks.com/,200,2026-11-27T03:47:34.686Z,False,False,False,True,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Confluent,https://www.confluent.io,https://www.confluent.io/,200,2026-11-27T03:47:34.710Z,False,False,True,True,False,False,False,False,no-referrer-when-downgrade
+b2b-saas,B2B SaaS & MarTech,MongoDB,https://www.mongodb.com,https://www.mongodb.com/,200,2026-11-27T03:47:34.731Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Elastic,https://www.elastic.co,https://www.elastic.co/,200,2026-11-27T03:47:34.736Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Cloudflare,https://www.cloudflare.com,https://www.cloudflare.com/,200,2026-11-27T03:47:34.747Z,True,False,True,True,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Fastly,https://www.fastly.com,https://www.fastly.com/,200,2026-11-27T03:47:34.783Z,False,False,False,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Okta,https://www.okta.com,https://www.okta.com/,200,2026-11-27T03:47:34.791Z,False,False,False,True,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,CrowdStrike,https://www.crowdstrike.com,https://www.crowdstrike.com/en-us/,200,2026-11-27T03:47:34.803Z,False,False,False,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Snyk,https://snyk.io,https://snyk.io/,200,2026-11-27T03:47:34.826Z,True,False,True,True,False,False,False,False,no-referrer
+b2b-saas,B2B SaaS & MarTech,GitLab,https://about.gitlab.com,https://about.gitlab.com/,200,2026-11-27T03:47:34.828Z,False,False,True,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Atlassian,https://www.atlassian.com,https://www.atlassian.com/,200,2026-11-27T03:47:34.833Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Twilio,https://www.twilio.com,https://www.twilio.com/en-us,200,2026-11-27T03:47:34.838Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Braze,https://www.braze.com,https://www.braze.com/,200,2026-11-27T03:47:34.871Z,True,False,True,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Iterable,https://iterable.com,https://iterable.com/,200,2026-11-27T03:47:34.876Z,False,False,False,True,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Customer.io,https://customer.io,https://customer.io/,200,2026-11-27T03:47:34.880Z,True,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,ActiveCampaign,https://www.activecampaign.com,https://www.activecampaign.com/,200,2026-11-27T03:47:34.898Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Mailchimp,https://mailchimp.com,https://mailchimp.com/,200,2026-11-27T03:47:34.903Z,False,False,True,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Pendo,https://www.pendo.io,https://www.pendo.io/,200,2026-11-27T03:47:34.918Z,False,False,True,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Gainsight,https://www.gainsight.com,https://www.gainsight.com/,200,2026-11-27T03:47:34.922Z,False,False,False,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Lattice,https://lattice.com,https://lattice.com/,200,2026-11-27T03:47:34.924Z,False,False,True,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Gusto,https://gusto.com,https://gusto.com/,403,2026-11-27T03:47:34.955Z,False,False,False,False,False,False,False,False,same-origin
+b2b-saas,B2B SaaS & MarTech,BambooHR,https://www.bamboohr.com,https://www.bamboohr.com/,200,2026-11-27T03:47:34.961Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Greenhouse,https://www.greenhouse.com,https://www.greenhouse.com/,200,2026-11-27T03:47:34.984Z,False,False,False,True,True,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Ashby,https://www.ashbyhq.com,https://www.ashbyhq.com/,200,2026-11-27T03:47:35.015Z,False,False,True,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,DocuSign,https://www.docusign.com,https://www.docusign.com/,200,2026-11-27T03:47:35.019Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,PandaDoc,https://www.pandadoc.com,https://www.pandadoc.com/,429,2026-11-27T03:47:35.024Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Box,https://www.box.com,https://www.box.com/,200,2026-11-27T03:47:35.046Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Dropbox,https://www.dropbox.com,https://www.dropbox.com/,200,2026-11-27T03:47:35.049Z,False,False,False,False,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Slack,https://slack.com,https://slack.com/,200,2026-11-27T03:47:35.059Z,True,False,True,True,False,False,False,False,no-referrer
+b2b-saas,B2B SaaS & MarTech,Zoom,https://www.zoom.com,https://www.zoom.com/,200,2026-11-27T03:47:35.060Z,False,False,False,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Zapier,https://zapier.com,https://zapier.com/,200,2026-11-27T03:47:35.064Z,True,False,True,True,True,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Make,https://www.make.com,https://www.make.com/,200,2026-11-27T03:47:35.073Z,False,False,False,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Workato,https://www.workato.com,https://www.workato.com/,200,2026-11-27T03:47:35.081Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Fivetran,https://www.fivetran.com,https://www.fivetran.com/,200,2026-11-27T03:47:35.087Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,dbt Labs,https://www.getdbt.com,https://www.getdbt.com/,200,2026-11-27T03:47:35.092Z,True,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Sigma Computing,https://www.sigmacomputing.com,https://www.sigmacomputing.com/,200,2026-11-27T03:47:35.095Z,True,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Hex,https://hex.tech,https://hex.tech/,200,2026-11-27T03:47:35.117Z,False,False,False,False,True,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Census,https://www.getcensus.com,https://www.fivetran.com/,200,2026-11-27T03:47:35.149Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Hightouch,https://hightouch.com,https://hightouch.com/,200,2026-11-27T03:47:35.170Z,False,False,True,False,False,False,True,False,unset
+b2b-saas,B2B SaaS & MarTech,Mutiny,https://www.mutinyhq.com,https://www.mutinyhq.com/,200,2026-11-27T03:47:35.174Z,False,False,False,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Clay,https://www.clay.com,https://www.clay.com/,200,2026-11-27T03:47:35.191Z,False,False,False,True,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Attio,https://attio.com,https://attio.com/,200,2026-11-27T03:47:35.198Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Close,https://www.close.com,https://close.com/,200,2026-11-27T03:47:35.203Z,False,False,False,False,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Copper,https://www.copper.com,https://www.copper.com/,200,2026-11-27T03:47:35.218Z,False,False,False,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Stape,https://stape.io,https://stape.io/,200,2026-11-27T03:47:35.246Z,False,True,True,False,False,False,True,False,same-origin
+b2b-saas,B2B SaaS & MarTech,Triple Whale,https://www.triplewhale.com,https://www.triplewhale.com/,403,2026-11-27T03:47:35.253Z,False,False,False,False,False,False,False,False,same-origin
+b2b-saas,B2B SaaS & MarTech,Northbeam,https://www.northbeam.io,https://www.northbeam.io/,200,2026-11-27T03:47:35.258Z,False,False,False,True,True,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Cometly,https://www.cometly.com,https://www.cometly.com/,200,2026-11-27T03:47:35.282Z,False,False,False,False,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Dreamdata,https://dreamdata.io,https://dreamdata.io/,200,2026-11-27T03:47:35.288Z,False,False,False,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Ruler Analytics,https://www.ruleranalytics.com,https://www.ruleranalytics.com/,200,2026-11-27T03:47:35.296Z,False,False,False,False,False,True,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Elevar,https://www.getelevar.com,https://www.audiense.com/products/audiense-online/,200,2026-11-27T03:47:35.314Z,False,False,True,False,False,False,False,False,strict-origin-when-cross-origin
+b2b-saas,B2B SaaS & MarTech,Able CDP,https://www.ablecdp.com,https://www.ablecdp.com/,200,2026-11-27T03:47:35.318Z,False,False,False,False,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,CallRail,https://www.callrail.com,https://www.callrail.com/,200,2026-11-27T03:47:35.326Z,False,False,True,True,False,False,False,False,unset
+b2b-saas,B2B SaaS & MarTech,Invoca,https://www.invoca.com,https://www.invoca.com/,200,2026-11-27T03:47:35.347Z,False,False,True,True,False,False,False,False,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Gymshark,https://www.gymshark.com,https://www.gymshark.com/,403,2026-11-27T03:47:35.350Z,False,False,False,False,False,False,False,False,strict-origin-when-cross-origin
+shopify-plus,Shopify Plus & DTC E-Commerce,Allbirds,https://www.allbirds.com,https://www.allbirds.com/,200,2026-11-27T03:47:35.359Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Brooklinen,https://www.brooklinen.com,https://www.brooklinen.com/,200,2026-11-27T03:47:35.407Z,False,False,True,True,False,True,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Bombas,https://bombas.com,https://bombas.com/,429,2026-11-27T03:47:35.414Z,False,False,False,False,False,False,False,False,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Glossier,https://www.glossier.com,https://www.glossier.com/,200,2026-11-27T03:47:35.478Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,ColourPop,https://colourpop.com,https://colourpop.com/,200,2026-11-27T03:47:35.481Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Alo Yoga,https://www.aloyoga.com,https://www.aloyoga.com/,200,2026-11-27T03:47:35.486Z,False,False,False,True,False,True,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Vuori,https://vuoriclothing.com,https://vuoriclothing.com/,200,2026-11-27T03:47:35.496Z,False,False,True,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Cotopaxi,https://www.cotopaxi.com,https://www.cotopaxi.com/,200,2026-11-27T03:47:35.497Z,False,False,False,False,True,True,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Chubbies,https://www.chubbiesshorts.com,https://www.chubbiesshorts.com/,200,2026-11-27T03:47:35.508Z,False,False,False,False,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Rothy's,https://rothys.com,https://rothys.com/,200,2026-11-27T03:47:35.510Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Away,https://www.awaytravel.com,https://www.awaytravel.com/,200,2026-11-27T03:47:35.519Z,False,False,False,False,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Ridge,https://ridge.com,https://ridge.com/,403,2026-11-27T03:47:35.527Z,False,False,False,False,False,False,False,False,same-origin
+shopify-plus,Shopify Plus & DTC E-Commerce,Casper,https://casper.com,https://casper.com/,200,2026-11-27T03:47:35.538Z,False,False,False,False,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Helix Sleep,https://helixsleep.com,https://helixsleep.com/,403,2026-11-27T03:47:35.572Z,False,False,False,False,False,False,False,False,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Eight Sleep,https://www.eightsleep.com,https://www.eightsleep.com/,200,2026-11-27T03:47:35.595Z,False,False,True,False,False,False,False,False,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Purple,https://purple.com,https://purple.com/,200,2026-11-27T03:47:35.598Z,False,False,False,True,False,False,False,False,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Huel,https://huel.com,https://huel.com/,200,2026-11-27T03:47:35.613Z,True,False,False,False,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,AG1,https://drinkag1.com,https://drinkag1.com/,429,2026-11-27T03:47:35.660Z,False,False,False,False,False,False,False,False,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Liquid I.V.,https://www.liquid-iv.com,https://www.liquid-iv.com/,200,2026-11-27T03:47:35.671Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Olipop,https://drinkolipop.com,https://drinkolipop.com/,200,2026-11-27T03:47:35.673Z,False,False,True,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Poppi,https://drinkpoppi.com,https://www.drinkpoppi.com/,200,2026-11-27T03:47:35.703Z,False,False,False,False,False,False,False,False,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Chamberlain Coffee,https://chamberlaincoffee.com,https://chamberlaincoffee.com/,200,2026-11-27T03:47:35.713Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Magic Spoon,https://magicspoon.com,https://magicspoon.com/,200,2026-11-27T03:47:35.719Z,False,False,False,False,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,MUD\WTR,https://mudwtr.com,https://mudwtr.com/,200,2026-11-27T03:47:35.728Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Seed,https://seed.com,https://seed.com/,403,2026-11-27T03:47:35.732Z,False,False,False,False,False,False,False,False,same-origin
+shopify-plus,Shopify Plus & DTC E-Commerce,Ritual,https://ritual.com,https://ritual.com/,200,2026-11-27T03:47:35.768Z,False,False,False,False,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Curology,https://curology.com,https://curology.com/,200,2026-11-27T03:47:35.778Z,False,False,False,True,False,False,False,False,strict-origin-when-cross-origin
+shopify-plus,Shopify Plus & DTC E-Commerce,Prose,https://prose.com,https://prose.com/,200,2026-11-27T03:47:35.806Z,False,False,True,True,False,False,False,False,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Function of Beauty,https://www.functionofbeauty.com,https://functionofbeauty.com/,200,2026-11-27T03:47:35.815Z,False,False,False,False,False,False,False,False,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Native,https://www.nativecos.com,https://www.nativecos.com/,200,2026-11-27T03:47:35.817Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Dr. Squatch,https://www.drsquatch.com,https://www.drsquatch.com/,200,2026-11-27T03:47:35.821Z,False,False,False,True,True,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Manscaped,https://www.manscaped.com,https://www.manscaped.com/,403,2026-11-27T03:47:35.825Z,False,False,False,False,False,False,False,False,same-origin
+shopify-plus,Shopify Plus & DTC E-Commerce,Beardbrand,https://www.beardbrand.com,https://www.beardbrand.com/,200,2026-11-27T03:47:35.868Z,False,False,False,False,True,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Caraway,https://www.carawayhome.com,https://www.carawayhome.com/,200,2026-11-27T03:47:35.887Z,False,False,False,False,True,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Our Place,https://fromourplace.com,https://fromourplace.com/,200,2026-11-27T03:47:35.899Z,False,False,False,False,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,HexClad,https://hexclad.com,https://hexclad.com/,200,2026-11-27T03:47:35.900Z,False,False,False,True,True,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Fellow,https://fellowproducts.com,https://fellowproducts.com/,200,2026-11-27T03:47:35.941Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Solo Stove,https://www.solostove.com,https://www.solostove.com/,403,2026-11-27T03:47:35.944Z,False,False,False,False,False,False,False,False,same-origin
+shopify-plus,Shopify Plus & DTC E-Commerce,YETI,https://www.yeti.com,https://www.yeti.com/,403,2026-11-27T03:47:35.982Z,False,False,False,False,False,False,False,False,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Hydro Flask,https://www.hydroflask.com,https://www.hydroflask.com/,403,2026-11-27T03:47:35.988Z,False,False,False,False,False,False,False,False,same-origin
+shopify-plus,Shopify Plus & DTC E-Commerce,Stanley,https://www.stanley1913.com,https://www.stanley1913.com/,200,2026-11-27T03:47:35.999Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Oura,https://ouraring.com,https://ouraring.com/,200,2026-11-27T03:47:36.025Z,False,False,False,True,False,False,False,False,strict-origin-when-cross-origin
+shopify-plus,Shopify Plus & DTC E-Commerce,WHOOP,https://www.whoop.com,https://www.whoop.com/,403,2026-11-27T03:47:36.051Z,False,False,False,False,False,False,False,False,same-origin
+shopify-plus,Shopify Plus & DTC E-Commerce,Therabody,https://www.therabody.com,https://www.therabody.com/,200,2026-11-27T03:47:36.065Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Peloton,https://www.onepeloton.com,https://www.onepeloton.com/,200,2026-11-27T03:47:36.071Z,False,False,False,True,False,False,False,False,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Tonal,https://www.tonal.com,https://tonal.com/,200,2026-11-27T03:47:36.071Z,False,False,False,False,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Mejuri,https://mejuri.com,https://mejuri.com/,200,2026-11-27T03:47:36.098Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Gorjana,https://www.gorjana.com,https://www.gorjana.com/,200,2026-11-27T03:47:36.104Z,False,False,False,False,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Pura Vida,https://www.puravidabracelets.com,https://www.puravidabracelets.com/,200,2026-11-27T03:47:36.108Z,False,False,False,False,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,MVMT,https://www.mvmt.com,https://mvmt.com/,200,2026-11-27T03:47:36.123Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Warby Parker,https://www.warbyparker.com,https://www.warbyparker.com/,403,2026-11-27T03:47:36.144Z,False,False,False,False,False,False,False,False,same-origin
+shopify-plus,Shopify Plus & DTC E-Commerce,Quince,https://www.quince.com,https://www.quince.com/,200,2026-11-27T03:47:36.168Z,False,False,False,False,False,True,False,False,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Everlane,https://www.everlane.com,https://www.everlane.com/,200,2026-11-27T03:47:36.178Z,False,False,False,False,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Reformation,https://www.thereformation.com,https://www.thereformation.com/,403,2026-11-27T03:47:36.181Z,False,False,False,False,False,False,False,False,same-origin
+shopify-plus,Shopify Plus & DTC E-Commerce,SKIMS,https://skims.com,https://skims.com/,200,2026-11-27T03:47:36.191Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Good American,https://www.goodamerican.com,https://www.goodamerican.com/,200,2026-11-27T03:47:36.194Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Spanx,https://spanx.com,https://spanx.com/,200,2026-11-27T03:47:36.210Z,False,False,False,False,False,True,False,True,strict-origin-when-cross-origin
+shopify-plus,Shopify Plus & DTC E-Commerce,ThirdLove,https://www.thirdlove.com,https://www.thirdlove.com/,200,2026-11-27T03:47:36.226Z,False,False,True,True,False,True,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,True Classic,https://www.trueclassictees.com,https://www.trueclassictees.com/,200,2026-11-27T03:47:36.261Z,False,False,False,False,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Cuts Clothing,https://www.cutsclothing.com,https://www.cutsclothing.com/,200,2026-11-27T03:47:36.267Z,False,False,False,False,True,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Mack Weldon,https://mackweldon.com,https://mackweldon.com/,200,2026-11-27T03:47:36.268Z,False,False,False,True,False,True,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Rhone,https://www.rhone.com,https://www.rhone.com/,403,2026-11-27T03:47:36.279Z,False,False,False,False,False,False,False,False,same-origin
+shopify-plus,Shopify Plus & DTC E-Commerce,Marine Layer,https://www.marinelayer.com,https://www.marinelayer.com/,200,2026-11-27T03:47:36.334Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Faherty,https://fahertybrand.com,https://fahertybrand.com/,200,2026-11-27T03:47:36.340Z,False,False,True,False,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Buck Mason,https://www.buckmason.com,https://www.buckmason.com/,200,2026-11-27T03:47:36.349Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Tecovas,https://www.tecovas.com,https://www.tecovas.com/,200,2026-11-27T03:47:36.353Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Thursday Boot,https://thursdayboots.com,https://thursdayboots.com/,200,2026-11-27T03:47:36.479Z,False,False,False,False,False,True,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,UNTUCKit,https://www.untuckit.com,https://www.untuckit.com/,200,2026-11-27T03:47:36.488Z,False,False,False,False,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Bonobos,https://bonobos.com,https://bonobos.com/,200,2026-11-27T03:47:36.507Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Peak Design,https://www.peakdesign.com,https://www.peakdesign.com/,200,2026-11-27T03:47:36.508Z,False,False,False,False,False,False,True,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Bellroy,https://bellroy.com,https://bellroy.com/,200,2026-11-27T03:47:36.511Z,False,False,False,False,False,False,False,False,"origin-when-cross-origin, strict-origin-when-cross-origin"
+shopify-plus,Shopify Plus & DTC E-Commerce,Nomad Goods,https://nomadgoods.com,https://nomadgoods.com/,200,2026-11-27T03:47:36.535Z,False,False,False,False,False,False,True,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Moment,https://www.shopmoment.com,https://www.shopmoment.com/,200,2026-11-27T03:47:36.539Z,False,False,False,False,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Casetify,https://www.casetify.com,https://www.casetify.com/,200,2026-11-27T03:47:36.589Z,False,False,False,False,False,True,False,False,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Dagne Dover,https://www.dagnedover.com,https://www.dagnedover.com/,200,2026-11-27T03:47:36.612Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Beis Travel,https://beistravel.com,https://beistravel.com/,200,2026-11-27T03:47:36.615Z,False,False,False,False,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Calpak,https://www.calpaktravel.com,https://www.calpaktravel.com/,200,2026-11-27T03:47:36.618Z,False,False,False,True,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Monos,https://monos.com,https://monos.com/,200,2026-11-27T03:47:36.621Z,False,False,False,False,False,False,False,True,unset
+shopify-plus,Shopify Plus & DTC E-Commerce,Bala,https://shopbala.com,https://shopbala.com/,200,2026-11-27T03:47:36.635Z,False,False,False,False,False,True,False,True,unset
+healthcare-legal,Healthcare & Legal,One Medical,https://www.onemedical.com,https://www.onemedical.com/,403,2026-11-27T03:47:36.709Z,False,False,False,False,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,Carbon Health,https://carbonhealth.com,https://carbonhealth.com/,200,2026-11-27T03:47:36.718Z,False,False,False,False,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,Tia,https://asktia.com,https://asktia.com/,200,2026-11-27T03:47:36.724Z,False,False,False,True,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,Parsley Health,https://www.parsleyhealth.com,https://www.parsleyhealth.com/,200,2026-11-27T03:47:36.761Z,False,False,False,False,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,Ro,https://ro.co,https://ro.co/,200,2026-11-27T03:47:36.762Z,False,False,False,False,True,False,False,False,strict-origin-when-cross-origin
+healthcare-legal,Healthcare & Legal,Hims,https://www.hims.com,https://www.hims.com/,403,2026-11-27T03:47:36.789Z,False,False,False,False,False,False,False,False,same-origin
+healthcare-legal,Healthcare & Legal,Zocdoc,https://www.zocdoc.com,https://www.zocdoc.com/,403,2026-11-27T03:47:36.796Z,False,False,False,False,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,Headway,https://headway.co,https://headway.co/,403,2026-11-27T03:47:36.803Z,False,False,False,False,False,False,False,False,same-origin
+healthcare-legal,Healthcare & Legal,Alma,https://helloalma.com,https://helloalma.com/,200,2026-11-27T03:47:36.806Z,False,False,False,True,False,False,False,False,same-origin
+healthcare-legal,Healthcare & Legal,Talkspace,https://www.talkspace.com,https://www.talkspace.com/,200,2026-11-27T03:47:36.816Z,False,False,False,True,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,BetterHelp,https://www.betterhelp.com,https://www.betterhelp.com/,200,2026-11-27T03:47:36.851Z,False,False,False,True,False,False,False,False,strict-origin-when-cross-origin
+healthcare-legal,Healthcare & Legal,Spring Health,https://www.springhealth.com,https://www.springhealth.com/,200,2026-11-27T03:47:36.859Z,False,False,True,False,True,False,True,False,unset
+healthcare-legal,Healthcare & Legal,Lyra Health,https://www.lyrahealth.com,https://www.lyrahealth.com/,200,2026-11-27T03:47:36.872Z,False,False,False,True,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,Modern Health,https://www.modernhealth.com,https://www.modernhealth.com/,200,2026-11-27T03:47:36.877Z,False,False,True,True,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,Maven Clinic,https://www.mavenclinic.com,https://www.mavenclinic.com/,200,2026-11-27T03:47:36.882Z,False,False,False,True,False,False,False,False,strict-origin-when-cross-origin
+healthcare-legal,Healthcare & Legal,Kindbody,https://kindbody.com,https://kindbody.com/,200,2026-11-27T03:47:36.911Z,False,False,False,False,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,Carrot Fertility,https://www.get-carrot.com,https://www.get-carrot.com/,200,2026-11-27T03:47:36.914Z,False,False,False,True,True,False,False,False,strict-origin-when-cross-origin
+healthcare-legal,Healthcare & Legal,Aspen Dental,https://www.aspendental.com,https://www.aspendental.com/,200,2026-11-27T03:47:36.917Z,False,False,False,False,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,Heartland Dental,https://www.heartland.com,https://heartland.com/,200,2026-11-27T03:47:36.921Z,False,False,False,False,False,False,False,False,origin
+healthcare-legal,Healthcare & Legal,Tend Dental,https://www.hellotend.com,https://www.hellotend.com/site/home,200,2026-11-27T03:47:36.972Z,False,False,False,False,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,ClearChoice,https://www.clearchoice.com,https://www.clearchoice.com/,200,2026-11-27T03:47:36.975Z,False,False,False,True,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,LaserAway,https://www.laseraway.com,https://www.laseraway.com/,403,2026-11-27T03:47:36.982Z,False,False,False,False,False,False,False,False,same-origin
+healthcare-legal,Healthcare & Legal,Ideal Image,https://www.idealimage.com,https://idealimage.com/,200,2026-11-27T03:47:36.987Z,False,False,False,False,False,False,False,False,same-origin
+healthcare-legal,Healthcare & Legal,Massage Envy,https://www.massageenvy.com,https://www.massageenvy.com/,200,2026-11-27T03:47:36.999Z,False,False,False,False,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,European Wax Center,https://waxcenter.com,https://waxcenter.com/,200,2026-11-27T03:47:37.018Z,False,False,True,True,False,False,False,True,unset
+healthcare-legal,Healthcare & Legal,The Joint Chiropractic,https://www.thejoint.com,https://www.thejoint.com/,200,2026-11-27T03:47:37.034Z,False,False,False,True,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,ATI Physical Therapy,https://www.atipt.com,https://www.atipt.com/,200,2026-11-27T03:47:37.043Z,False,False,False,False,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,Ivy Rehab,https://www.ivyrehab.com,https://ivyrehab.com/,200,2026-11-27T03:47:37.051Z,False,False,False,False,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,Concentra,https://www.concentra.com,https://www.concentra.com/,403,2026-11-27T03:47:37.065Z,False,False,False,False,False,False,False,False,same-origin
+healthcare-legal,Healthcare & Legal,CityMD,https://www.citymd.com,https://www.citymd.com/,200,2026-11-27T03:47:37.084Z,False,False,True,True,False,False,False,False,origin-when-cross-origin
+healthcare-legal,Healthcare & Legal,Morgan & Morgan,https://www.forthepeople.com,https://www.forthepeople.com/,200,2026-11-27T03:47:37.088Z,False,False,True,True,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,Sweet James,https://www.sweetjames.com,https://sweetjames.com/,200,2026-11-27T03:47:37.089Z,False,False,False,False,True,False,False,False,unset
+healthcare-legal,Healthcare & Legal,Jacoby & Meyers,https://www.jacobyandmeyers.com,https://www.jacobyandmeyers.com/,200,2026-11-27T03:47:37.128Z,False,False,False,False,True,False,False,False,strict-origin-when-cross-origin
+healthcare-legal,Healthcare & Legal,Cellino Law,https://www.cellinolaw.com,https://www.cellinolaw.com/,200,2026-11-27T03:47:37.152Z,False,False,False,False,True,False,False,False,unset
+healthcare-legal,Healthcare & Legal,Sokolove Law,https://www.sokolovelaw.com,https://www.sokolovelaw.com/,200,2026-11-27T03:47:37.172Z,False,False,False,False,True,True,False,False,strict-origin-when-cross-origin
+healthcare-legal,Healthcare & Legal,LegalZoom,https://www.legalzoom.com,https://www.legalzoom.com/,200,2026-11-27T03:47:37.173Z,False,False,False,True,True,False,False,False,strict-origin-when-cross-origin
+healthcare-legal,Healthcare & Legal,Rocket Lawyer,https://www.rocketlawyer.com,https://www.rocketlawyer.com/,200,2026-11-27T03:47:37.173Z,False,False,False,False,False,False,False,False,unset
+healthcare-legal,Healthcare & Legal,Clio,https://www.clio.com,https://www.clio.com/,403,2026-11-27T03:47:37.228Z,False,False,False,False,False,False,False,False,same-origin
+healthcare-legal,Healthcare & Legal,Filevine,https://www.filevine.com,https://www.filevine.com/,200,2026-11-27T03:47:37.243Z,False,False,True,True,False,False,False,False,same-origin
+healthcare-legal,Healthcare & Legal,MyCase,https://www.mycase.com,https://www.mycase.com/,200,2026-11-27T03:47:37.256Z,False,False,False,False,False,False,False,False,strict-origin-when-cross-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Stripe,https://stripe.com,https://stripe.com/,200,2026-11-27T03:47:37.341Z,False,False,False,False,False,False,False,False,no-referrer-when-downgrade
+fintech-enterprise,FinTech & Enterprise Cloud,Ramp,https://ramp.com,https://ramp.com/,200,2026-11-27T03:47:37.343Z,False,False,False,True,False,False,True,False,strict-origin-when-cross-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Brex,https://www.brex.com,https://www.brex.com/,200,2026-11-27T03:47:37.351Z,False,False,False,True,False,False,False,False,strict-origin-when-cross-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Mercury,https://mercury.com,https://mercury.com/,200,2026-11-27T03:47:37.356Z,False,False,False,True,False,False,False,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Carta,https://carta.com,https://carta.com/,403,2026-11-27T03:47:37.375Z,False,False,False,False,False,False,False,False,same-origin
+fintech-enterprise,FinTech & Enterprise Cloud,BILL,https://www.bill.com,https://www.bill.com/,200,2026-11-27T03:47:37.380Z,False,False,False,True,False,False,False,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Navan,https://navan.com,https://navan.com/,200,2026-11-27T03:47:37.383Z,False,False,True,True,False,False,False,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Expensify,https://use.expensify.com,https://use.expensify.com/,200,2026-11-27T03:47:37.400Z,False,False,False,True,False,True,False,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Airbase,https://www.airbase.com,https://www.airbase.com/,200,2026-11-27T03:47:37.411Z,False,False,False,True,False,False,False,False,strict-origin-when-cross-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Stampli,https://www.stampli.com,https://www.stampli.com/,200,2026-11-27T03:47:37.440Z,False,False,False,True,False,False,False,False,same-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Tipalti,https://tipalti.com,https://tipalti.com/,200,2026-11-27T03:47:37.441Z,False,False,True,True,True,False,False,False,strict-origin-when-cross-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Coupa,https://www.coupa.com,https://www.coupa.com/,403,2026-11-27T03:47:37.447Z,False,False,False,False,False,False,False,False,same-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Zip,https://ziphq.com,https://zip.com/,200,2026-11-27T03:47:37.516Z,False,False,False,True,True,False,False,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Melio,https://meliopayments.com,https://melio.com/,200,2026-11-27T03:47:37.534Z,False,False,False,False,False,False,False,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Rho,https://www.rho.co,https://www.rho.co/,429,2026-11-27T03:47:37.540Z,False,False,False,False,False,False,False,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Wise,https://wise.com,https://wise.com/,200,2026-11-27T03:47:37.545Z,False,False,False,False,False,False,False,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Revolut,https://www.revolut.com,https://www.revolut.com/,403,2026-11-27T03:47:37.554Z,False,False,False,False,False,False,False,False,same-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Chime,https://www.chime.com,https://www.chime.com/,403,2026-11-27T03:47:37.567Z,False,False,False,False,False,False,False,False,same-origin
+fintech-enterprise,FinTech & Enterprise Cloud,SoFi,https://www.sofi.com,https://www.sofi.com/,403,2026-11-27T03:47:37.570Z,False,False,False,False,False,False,False,False,same-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Robinhood,https://robinhood.com,https://robinhood.com/us/en/,200,2026-11-27T03:47:37.575Z,False,False,False,True,False,False,False,False,strict-origin-when-cross-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Coinbase,https://www.coinbase.com,https://www.coinbase.com/,403,2026-11-27T03:47:37.601Z,False,False,False,False,False,False,False,False,same-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Plaid,https://plaid.com,https://plaid.com/,200,2026-11-27T03:47:37.606Z,False,False,False,True,False,False,False,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Adyen,https://www.adyen.com,https://www.adyen.com/,200,2026-11-27T03:47:37.616Z,False,True,True,True,False,False,False,False,strict-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Checkout.com,https://www.checkout.com,https://www.checkout.com/,200,2026-11-27T03:47:37.675Z,False,False,True,True,False,False,False,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Klarna,https://www.klarna.com,https://www.klarna.com/us/?grs=%2F&grr=empty,200,2026-11-27T03:47:37.687Z,False,False,True,True,False,False,False,False,strict-origin-when-cross-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Affirm,https://www.affirm.com,https://www.affirm.com/,200,2026-11-27T03:47:37.692Z,False,False,False,False,False,False,False,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Square,https://squareup.com,https://squareup.com/us/en,200,2026-11-27T03:47:37.714Z,False,False,False,False,False,False,False,False,strict-origin-when-cross-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Toast,https://pos.toasttab.com,https://pos.toasttab.com/,403,2026-11-27T03:47:37.725Z,False,False,False,False,False,False,False,False,same-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Lightspeed,https://www.lightspeedhq.com,https://www.lightspeedhq.com/,200,2026-11-27T03:47:37.734Z,False,False,True,True,False,False,False,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Marqeta,https://www.marqeta.com,https://www.marqeta.com/,200,2026-11-27T03:47:37.736Z,False,False,False,True,False,False,True,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Lithic,https://www.lithic.com,https://www.lithic.com/,200,2026-11-27T03:47:37.742Z,False,False,False,False,True,False,False,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Modern Treasury,https://www.moderntreasury.com,https://www.moderntreasury.com/,200,2026-11-27T03:47:37.748Z,False,False,False,False,False,False,False,False,origin-when-cross-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Pilot,https://pilot.com,https://pilot.com/,200,2026-11-27T03:47:37.766Z,False,False,False,True,False,False,True,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Numeric,https://www.numeric.io,https://www.numeric.io/,200,2026-11-27T03:47:37.790Z,False,False,False,False,False,False,False,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Puzzle,https://puzzle.io,https://puzzle.io/,200,2026-11-27T03:47:37.795Z,False,False,False,True,True,False,False,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Vouch,https://www.vouch.us,https://www.vouch.us/,200,2026-11-27T03:47:37.798Z,False,False,False,True,True,False,False,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Embroker,https://www.embroker.com,https://www.embroker.com/,200,2026-11-27T03:47:37.803Z,False,False,False,True,False,False,False,False,unset
+fintech-enterprise,FinTech & Enterprise Cloud,Anrok,https://www.anrok.com,https://www.anrok.com/,403,2026-11-27T03:47:37.806Z,False,False,False,False,False,False,False,False,same-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Avalara,https://www.avalara.com,https://www.avalara.com/us/en/index.html,200,2026-11-27T03:47:37.808Z,False,False,False,True,False,False,False,False,strict-origin-when-cross-origin
+fintech-enterprise,FinTech & Enterprise Cloud,Maxio,https://www.maxio.com,https://www.maxio.com/,200,2026-11-27T03:47:37.815Z,False,False,False,True,False,False,False,False,unset

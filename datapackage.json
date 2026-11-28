@@ -1,0 +1,40 @@
+{
+  "name": "attribution-benchmark-2026",
+  "title": "2026 Multi-Vertical Ad Attribution & Consent Mode v2 Benchmark Dataset",
+  "description": "Read-only November 26, 2026 HTTP scan of 222 live websites across B2B SaaS, Shopify Plus DTC, Healthcare/Legal, and FinTech measuring CMP presence, inline Consent Mode v2 defaults, booking embeds, click-ID scripts, and first-party sGTM loaders.",
+  "version": "2026.11",
+  "homepage": "https://attributionrepair.com/research/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "multi-vertical-222-csv",
+      "path": "data/2026-multi-vertical-attribution-study.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "multi-vertical-222-json",
+      "path": "data/2026-multi-vertical-attribution-study.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "b2b-28-csv",
+      "path": "data/2026-b2b-attribution-leak-study.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "b2b-28-json",
+      "path": "data/2026-b2b-attribution-leak-study.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}

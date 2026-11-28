@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you cite this benchmark dataset, please cite it using the metadata below."
+type: dataset
+title: "2026 Multi-Vertical Ad Attribution and Consent Mode v2 Benchmark Dataset"
+version: "2026.11"
+date-released: "2026-11-26"
+license: CC-BY-4.0
+url: "https://attributionrepair.com/research/"
+repository-code: "https://github.com/farhanmunshi-ops/attribution-benchmark-2026"
+authors:
+  - family-names: "Munshi"
+    given-names: "Farhan"
+    affiliation: "AttributionRepair"
+    website: "https://farhanmunshi.co/"
+keywords:
+  - "attribution"
+  - "consent-mode-v2"
+  - "server-side-gtm"
+  - "google-ads-data-manager-api"
+  - "meta-capi"
+  - "b2b-saas"
+  - "shopify-plus"

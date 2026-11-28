@@ -1,0 +1,31 @@
+company,category,url,finalUrl,httpStatus,checkedAt,thirdPartyGtm,firstPartySgtm,consentDefault,hasCmp,hasClickIdCapture,hasMetaPixel,hasIframeBooker,refPolicy
+HubSpot,B2B SaaS,https://www.hubspot.com,https://www.hubspot.com/,200,2026-11-27T01:29:30.595Z,False,False,False,False,False,False,False,no-referrer-when-downgrade
+Salesforce,B2B SaaS,https://www.salesforce.com,https://www.salesforce.com/?bc=DB,200,2026-11-27T01:29:30.660Z,False,False,False,True,False,False,False,strict-origin-when-cross-origin
+Webflow,B2B SaaS,https://webflow.com,https://webflow.com/,200,2026-11-27T01:29:30.661Z,False,False,False,False,False,False,False,strict-origin-when-cross-origin
+Shopify,E-Commerce Platform,https://www.shopify.com,https://www.shopify.com/,200,2026-11-27T01:29:30.661Z,False,False,False,False,False,False,False,unset
+Gong,B2B SaaS,https://www.gong.io,https://www.gong.io/,200,2026-11-27T01:29:30.661Z,True,False,False,True,False,False,True,unset
+Chili Piper,RevOps SaaS,https://www.chilipiper.com,https://www.chilipiper.com/,200,2026-11-27T01:29:30.662Z,False,False,False,False,False,False,True,strict-origin-when-cross-origin
+Calendly,B2B SaaS,https://calendly.com,https://calendly.com/,200,2026-11-27T01:29:30.662Z,False,False,False,True,False,False,True,unset
+Typeform,B2B SaaS,https://www.typeform.com,https://www.typeform.com/,200,2026-11-27T01:29:30.662Z,False,False,False,True,False,False,True,unset
+Klaviyo,MarTech SaaS,https://www.klaviyo.com,https://www.klaviyo.com/,200,2026-11-27T01:29:30.663Z,False,False,False,True,False,False,False,strict-origin-when-cross-origin
+Segment,Data SaaS,https://segment.com,https://www.twilio.com/en-us/segment,200,2026-11-27T01:29:30.663Z,False,False,False,False,False,False,False,unset
+Attentive,MarTech SaaS,https://www.attentive.com,https://www.attentive.com/,200,2026-11-27T01:29:30.664Z,False,False,False,False,False,False,False,unset
+Gorgias,E-Comm SaaS,https://www.gorgias.com,https://www.gorgias.com/,200,2026-11-27T01:29:30.664Z,False,False,False,False,False,False,False,unset
+Triple Whale,Attribution SaaS,https://www.triplewhale.com,https://www.triplewhale.com/,403,2026-11-27T01:29:30.664Z,False,False,False,False,False,False,False,same-origin
+Northbeam,Attribution SaaS,https://www.northbeam.io,https://www.northbeam.io/,200,2026-11-27T01:29:30.664Z,False,False,False,True,True,False,False,unset
+Cometly,Attribution SaaS,https://www.cometly.com,https://www.cometly.com/,200,2026-11-27T01:29:30.664Z,False,False,False,False,False,False,False,strict-origin-when-cross-origin
+Vanta,B2B SaaS,https://www.vanta.com,https://www.vanta.com/,200,2026-11-27T01:29:30.665Z,False,False,True,True,False,False,True,unset
+Drata,B2B SaaS,https://drata.com,https://drata.com/,403,2026-11-27T01:29:30.665Z,False,False,False,False,False,False,False,same-origin
+Ramp,FinTech B2B,https://ramp.com,https://ramp.com/,200,2026-11-27T01:29:30.665Z,False,False,False,True,False,False,True,strict-origin-when-cross-origin
+Brex,FinTech B2B,https://www.brex.com,https://www.brex.com/,200,2026-11-27T01:29:30.665Z,False,False,False,True,False,False,False,strict-origin-when-cross-origin
+Rippling,B2B SaaS,https://www.rippling.com,https://www.rippling.com/,200,2026-11-27T01:29:30.665Z,False,False,False,True,False,False,False,unset
+Deel,B2B SaaS,https://www.deel.com,https://www.deel.com/,200,2026-11-27T01:29:30.666Z,False,False,True,True,False,False,False,same-origin
+Notion,B2B SaaS,https://www.notion.com,https://www.notion.com/,200,2026-11-27T01:29:30.666Z,False,False,False,False,False,False,False,strict-origin-when-cross-origin
+Airtable,B2B SaaS,https://www.airtable.com,https://www.airtable.com/,200,2026-11-27T01:29:30.666Z,True,False,True,True,False,False,False,no-referrer-when-downgrade
+Monday.com,B2B SaaS,https://monday.com,https://monday.com/,200,2026-11-27T01:29:30.666Z,False,False,False,False,False,False,False,unset
+Asana,B2B SaaS,https://asana.com,https://asana.com/,200,2026-11-27T01:29:30.666Z,False,False,False,True,False,False,False,unset
+ClickUp,B2B SaaS,https://clickup.com,https://clickup.com/,200,2026-11-27T01:29:30.666Z,False,False,True,True,False,False,False,no-referrer-when-downgrade
+PostHog,DevTools SaaS,https://posthog.com,https://posthog.com/,200,2026-11-27T01:29:30.667Z,False,False,False,False,False,False,False,unset
+Amplitude,Analytics SaaS,https://amplitude.com,https://amplitude.com/,200,2026-11-27T01:29:30.667Z,False,False,True,False,False,False,False,unset
+Mixpanel,Analytics SaaS,https://mixpanel.com,https://mixpanel.com/home/,200,2026-11-27T01:29:30.667Z,False,False,False,False,False,False,False,strict-origin-when-cross-origin
+Stape,Tagging SaaS,https://stape.io,https://stape.io/,200,2026-11-27T01:29:30.667Z,False,False,True,False,False,False,True,same-origin
